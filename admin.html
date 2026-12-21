@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="data:,">
+    <title>Quản trị RSVP | Graduation Garden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+  </head>
+  <body>
+    <main class="admin-shell">
+      <header class="admin-header">
+        <a href="./" class="admin-brand">G<span>✧</span>G <small>PRIVATE RSVP</small></a>
+        <a class="back-link" href="./">← Back to invitation</a>
+      </header>
+      <section class="login-panel" id="login-panel">
+        <p class="eyebrow">HOST ACCESS ONLY</p>
+        <h1>Welcome <em>back</em></h1>
+        <p class="subcopy">Đăng nhập để xem phản hồi khách mời.</p>
+        <form id="login-form">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="username" required>
+          <label for="password">Mật khẩu</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+          <button type="submit" id="login-button">Đăng nhập <span>↗</span></button>
+          <p class="feedback" id="login-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="dashboard" id="dashboard" hidden>
+        <div class="dashboard-heading">
+          <div><p class="eyebrow">YOUR GUESTBOOK</p><h1>RSVP <em>responses</em></h1></div>
+          <button class="signout-button" id="signout-button" type="button">Đăng xuất</button>
+        </div>
+        <div class="stats">
+          <article><span>TỔNG PHẢN HỒI</span><strong id="total-count">0</strong></article>
+          <article><span>SẼ THAM DỰ</span><strong id="attending-count">0</strong></article>
+          <article><span>KHÔNG THAM DỰ</span><strong id="declined-count">0</strong></article>
+        </div>
+        <div class="tools">
+          <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Tìm theo tên khách..." autocomplete="off"></label>
+          <select id="attendance-filter" aria-label="Lọc trạng thái">
+            <option value="all">Tất cả phản hồi</option>
+            <option value="attending">Sẽ tham dự</option>
+            <option value="declined">Không tham dự</option>
+          </select>
+          <button class="refresh-button" id="refresh-button" type="button">↻ Làm mới</button>
+        </div>
+        <p class="dashboard-feedback" id="dashboard-feedback" role="status"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>TÊN KHÁCH</th><th>TRẠNG THÁI</th><th>LỜI NHẮN</th><th>THỜI GIAN GỬI</th></tr></thead>
+            <tbody id="responses-body"></tbody>
+          </table>
+          <p class="empty-state" id="empty-state" hidden>Chưa có phản hồi phù hợp.</p>
+        </div>
+      </section>
+      <footer>Guest responses are private. Please handle them with care.</footer>
+    </main>
+    <script src="config.js"></script>
+    <script type="module" src="admin.js"></script>
+  </body>
+</html>

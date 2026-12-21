@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600">
+  <defs>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6e8e3"/>
+      <stop offset="1" stop-color="#dce8e4"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fffdf9" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fffdf9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="600" fill="url(#paper)"/>
+  <circle cx="250" cy="275" r="220" fill="url(#glow)"/>
+  <g fill="none" stroke="#bc828b" stroke-width="2" opacity=".65">
+    <path d="M54 482c69-69 82-145 70-220m286 220c-68-69-81-145-69-220"/>
+    <path d="M80 395c-28-33-22-61 8-66 16 24 11 47-8 66Zm35-70c-4-39 14-58 43-44 0 30-17 47-43 44Zm287 70c28-33 22-61-8-66-16 24-11 47 8 66Zm-35-70c4-39-14-58-43-44 0 30 17 47 43 44Z"/>
+    <path d="M203 304c-37-37-28-75 18-88 30 28 24 62-18 88Zm74 0c37-37 28-75-18-88-30 28-24 62 18 88Z"/>
+    <path d="M240 353c-42-34-36-72 0-98 36 26 42 64 0 98Z"/>
+  </g>
+  <circle cx="240" cy="259" r="7" fill="#c9aa79"/>
+  <text x="240" y="540" fill="#95606c" font-family="Georgia,serif" font-size="18" letter-spacing="3" text-anchor="middle">YOUR PORTRAIT</text>
+</svg>
