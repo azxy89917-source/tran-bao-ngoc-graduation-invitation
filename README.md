@@ -37,7 +37,7 @@ The database accepts public RSVP inserts, but does not permit public reads. Only
 
 The repository includes a GitHub Actions workflow that publishes the static site to GitHub Pages on pushes to `main`. For a free public GitHub Pages link, the repository must be public. Once published, the website is available at:
 
-`https://azxy89917-source.github.io/graduation-garden-invitation/`
+`https://azxy89917-source.github.io/tran-bao-ngoc-graduation-invitation/`
 
 RSVP saving and admin login remain disabled until a Supabase project is configured.
 
